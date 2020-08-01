@@ -1,4 +1,4 @@
-# Laravel-blog Restful APIs Document (https://www.taiwan7tea.com.tw)
+# Laravel-blog Restful APIs Document
 
 ##### 上傳圖片
 1. [上傳圖片](#上傳圖片-上傳圖片) （ 前端串接OK ）
