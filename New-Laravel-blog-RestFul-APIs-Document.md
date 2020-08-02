@@ -2,12 +2,16 @@
 
 ##### 上傳圖片
 1. [上傳圖片](#上傳圖片-上傳圖片)
+
 ##### 後台使用者系統權限
 1. [後台人員-登入](#後台人員-登入)
 2. [後台人員-登出](#後台人員-登出)
 3. [後台人員-獲取使用者AsideMenu](#後台人員-獲取使用者側邊欄資訊)
 
 ##### 系統使用者管理
+##### 會員列表
+1. [會員列表-獲取所有會員資訊](#會員列表-獲取所有會員資訊)
+
 ##### 系統維護管理
 
 ## 上傳圖片
@@ -163,3 +167,55 @@
     "message": "Token Signature could not be verified.",
     "data": ""
   }
+```
+## 會員列表
+#### 會員列表-獲取所有會員資訊
+```
+[API_URL]: /api/get-members-list/{tag?}?page={page}
+[Method]: GET
+[Header]:
+  Accept: application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
+[Input]:
+  {
+   tag : tag為會員列表的顯示排序畫面選單(tag為'all'表示依照會員編號(舊到新)、tag為'1'表示依照會員編號(新到舊)、tag為'2'表示依照消費金額（高到低)、tag為'3'表示依照累積訂單數（多到少))
+   page : 頁數
+  }
+
+[成功回應]:
+  {
+    "success": true,
+    "message": "成功顯示會員列表",
+    "data": {
+        "pagination": {
+            "current_page": 1,
+            "total_page": 4,
+            "has_pre": false,
+            "has_next": 2
+        },
+        "member_order_list": [
+            {
+                "id": 1,
+                "name": "比嘎啾",
+                "username": "pikachu",
+                "phone": "0974524193",
+                "member_level": "platinum",
+                "total_order": 11,
+                "created_at": "2020-03-13",
+                "totalCost": 5145
+            }
+        ]
+    }
+  }
+[失敗回應]:
+  {
+    "success" => true,
+    "message" => "超出頁數",
+    "data" => "",
+  }
+  {
+    "success" => false,
+    "message" => "格式錯誤",
+    "data" => "",
+  }
+```
