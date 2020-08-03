@@ -46,7 +46,7 @@
 ## 後台使用者系統權限
 #### 後台人員-登入
 ```
-[API_URL]: /api/login
+[API_URL]: /api/backstage-login
 [Method]: POST
 [Header]:
   Accept application/json (允許接受 json 格式)
@@ -196,7 +196,7 @@
             "has_pre": false,
             "has_next": 2
         },
-        "member_order_list": [
+        "member_list": [
             {
                 "id": 1,
                 "name": "比嘎啾",
@@ -239,18 +239,12 @@
     "success" => true,
     "message" => "成功顯示會員詳細資訊",
     "data": {
-        "member": {
-            "id": 1,
-            "name": "比嘎啾",
-            "username": "pikachu",
-            "phone": "0930784441",
-            "member_level": "diamond",
-            "email": "chuchupikachu@hotmail.com"
-        },
-        "total_cost": 1370,
-        "total_order": 2,
-        "total_point": 20,
-        "total_coupon": 3
+        "id": 1,
+        "name": "Jacques",
+        "username": "rachelle03",
+        "phone": "0956605387",
+        "member_level": "diamond",
+        "email": "breitenberg.dawn@hotmail.com"
     }
 }
 [失敗回應]:
@@ -279,20 +273,16 @@
 
 [成功回應]:
   {
-    "success" => true,
-    "message" => "成功顯示會員資訊",
-    "data" => [
-        {
-            "id": 2,
-            "name": "Vicente",
-            "username": "lizeth.lakin",
-            "phone": "0929423944",
-            "member_level": "diamond",
-            "total_order": 1,
-            "created_at": "2020-05-22",
-            "totalCost": 50
-        }
-    ]
+    "success": true,
+    "message": "成功顯示會員資訊",
+    "data": {
+        "id": 186,
+        "name": "Zoe",
+        "username": "skyla38",
+        "phone": "0945452145",
+        "member_level": "diamond",
+        "created_at": "1970-01-01"
+    }
   }
 [失敗回應]:
   {
