@@ -14,6 +14,7 @@
 2. [會員列表-獲取會員詳細資訊](#會員列表-獲取會員詳細資訊)
 3. [會員列表-獲取搜尋會員資料](#會員列表-獲取搜尋會員資料)
 4. [會員列表-修改會員詳細資料](#會員列表-修改會員詳細資料)
+5. [會員列表-刪除會員](#會員列表-刪除會員)
 ##### 系統維護管理
 
 ## 上傳圖片
@@ -317,6 +318,36 @@
     memberId = 1(代表要修改的那個會員的id)
     type = name (有name和phone和email)
     data = Tom (type輸name，data輸Tom，type輸phone，data輸0970000000，type輸email，data輸taiwanNoOne@gmail.com)
+  }
+
+[成功回應]:
+  {
+    "success" => true,
+    "message" => "成功更新會員資料",
+    "data" => ''
+  }
+[失敗回應]:
+  {
+    'success' => false,
+    'message' => 'The data format is invalid.',
+    'data' => '',
+  }
+  {
+    "success" => true,
+    "message" => "更新會員資料失敗",
+    "data":
+  }
+```
+#### 會員列表-刪除會員
+```
+[API_URL]: /api/delete-member
+[Method]: POST
+[Header]:
+  Accept: application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
+[Input]:
+  {
+    memberId = 1(代表要修改的那個會員的id)
   }
 
 [成功回應]:
