@@ -263,7 +263,6 @@
     "data":
   }
 ```
-```
 #### 會員列表-獲取搜尋會員資料
 ```
 [API_URL]: /api/search-member/{data?}
