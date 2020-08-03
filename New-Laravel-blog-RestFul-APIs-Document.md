@@ -219,7 +219,6 @@
     "data" => "",
   }
 ```
-```
 #### 會員列表-獲取會員詳細資訊
 ```
 [API_URL]: /api/get-member/{memberId?}
