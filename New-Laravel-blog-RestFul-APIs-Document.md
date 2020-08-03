@@ -12,6 +12,7 @@
 ##### 會員列表
 1. [會員列表-獲取所有會員資訊](#會員列表-獲取所有會員資訊)
 2. [會員列表-獲取會員詳細資訊](#會員列表-獲取會員詳細資訊)
+3. [會員列表-獲取搜尋會員資料](#會員列表-獲取搜尋會員資料)
 ##### 系統維護管理
 
 ## 上傳圖片
@@ -259,6 +260,48 @@
   {
     "success" => false,
     "message" => "格式錯誤",
+    "data":
+  }
+```
+```
+#### 會員列表-獲取搜尋會員資料
+```
+[API_URL]: /api/search-member/{data?}
+[Method]: GET
+[Header]:
+  Accept: application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
+[Input]:
+  {
+    data : 0987878878(輸入姓名或帳號或手機)
+  }
+
+[成功回應]:
+  {
+    "success" => true,
+    "message" => "成功顯示會員資訊",
+    "data" => [
+        {
+            "id": 2,
+            "name": "Vicente",
+            "username": "lizeth.lakin",
+            "phone": "0929423944",
+            "member_level": "diamond",
+            "total_order": 1,
+            "created_at": "2020-05-22",
+            "totalCost": 50
+        }
+    ]
+  }
+[失敗回應]:
+  {
+    'success' => false,
+    'message' => '請輸入搜尋條件',
+    'data' => '',
+  }
+  {
+    "success" => true,
+    "message" => "查無資訊",
     "data":
   }
 ```
