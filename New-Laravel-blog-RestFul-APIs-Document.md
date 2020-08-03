@@ -126,7 +126,7 @@
 ```
 #### 後台人員-登出
 ```
-[API_URL]: /api/logout
+[API_URL]: /api/backstage-logout
 [Method]: POST
 [Header]:
   Accept : application/json (允許接受 json 格式)
