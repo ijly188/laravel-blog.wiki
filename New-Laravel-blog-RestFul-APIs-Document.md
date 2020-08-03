@@ -11,7 +11,7 @@
 ##### 系統使用者管理
 ##### 會員列表
 1. [會員列表-獲取所有會員資訊](#會員列表-獲取所有會員資訊)
-
+2. [會員列表-獲取會員詳細資訊](#會員列表-獲取會員詳細資訊)
 ##### 系統維護管理
 
 ## 上傳圖片
@@ -219,3 +219,46 @@
     "data" => "",
   }
 ```
+```
+#### 會員列表-獲取會員詳細資訊
+```
+[API_URL]: /api/get-member/{memberId?}
+[Method]: GET
+[Header]:
+  Accept: application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
+[Input]:
+  {
+   memberId = 會員id
+  }
+
+[成功回應]:
+  {
+    "success" => true,
+    "message" => "成功顯示會員詳細資訊",
+    "data": {
+        "member": {
+            "id": 1,
+            "name": "比嘎啾",
+            "username": "pikachu",
+            "phone": "0930784441",
+            "member_level": "diamond",
+            "email": "chuchupikachu@hotmail.com"
+        },
+        "total_cost": 1370,
+        "total_order": 2,
+        "total_point": 20,
+        "total_coupon": 3
+    }
+}
+[失敗回應]:
+  {
+    "success" => true,
+    "message" => "查無此會員",
+    "data": ""
+  }
+  {
+    "success" => false,
+    "message" => "格式錯誤",
+    "data":
+  }
