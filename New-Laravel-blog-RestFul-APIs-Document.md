@@ -3,6 +3,10 @@
 ##### 上傳圖片
 1. [上傳圖片](#上傳圖片-上傳圖片)
 
+##### 系統服務
+1. [系統服務-取得系統服務狀態](#系統服務-取得系統服務狀態)
+2. [系統服務-更新系統服務狀態](#系統服務-更新系統服務狀態)
+
 ##### 後台使用者系統權限
 1. [後台人員-登入](#後台人員-登入)
 2. [後台人員-登出](#後台人員-登出)
@@ -40,6 +44,55 @@
 {
     "success": false,
     "message": "圖片類型錯誤或上傳失敗",
+    "data": ""
+}
+```
+## 系統服務
+#### 系統服務-取得系統服務狀態
+```
+[API_URL]: /api/check-service
+[Method]: GET
+[Header]:
+  Accept application/json (允許接受 json 格式)
+[Input]:
+  {
+    
+  }
+[成功回應]:
+{
+    "success": true,
+    "message": "取得系統設定",
+    "data": [
+        {
+            "maintain_mode": 0
+        }
+    ]
+}
+[失敗回應]:
+{
+    
+}
+#### 系統服務-更新系統服務狀態
+```
+[API_URL]: /api/update-service
+[Method]: POST
+[Header]:
+  Accept application/json (允許接受 json 格式)
+[Input]:
+  {
+    "systemconfig": "maintain_mode",
+    "systemconfigstatus": 0
+  }
+[成功回應]:
+{
+    "success": true,
+    "message": "更新系統設定成功",
+    "data": ""
+}
+[失敗回應]:
+{
+    "success": true,
+    "message": "更新系統設定失敗",
     "data": ""
 }
 ```
