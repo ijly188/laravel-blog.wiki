@@ -1,5 +1,8 @@
 # Laravel-blog Restful APIs Document
 
+##### 前台會員登入
+1. [前台會員-登入](#前台會員-登入)
+
 ##### 上傳圖片
 1. [上傳圖片](#上傳圖片-上傳圖片)
 
@@ -13,7 +16,7 @@
 3. [後台人員-獲取使用者AsideMenu](#後台人員-獲取使用者側邊欄資訊)
 
 ##### 系統使用者管理
-##### 會員列表
+##### 後台會員列表
 1. [會員列表-獲取所有會員資訊](#會員列表-獲取所有會員資訊)
 2. [會員列表-獲取會員詳細資訊](#會員列表-獲取會員詳細資訊)
 3. [會員列表-獲取搜尋會員資料](#會員列表-獲取搜尋會員資料)
@@ -46,6 +49,56 @@
     "message": "圖片類型錯誤或上傳失敗",
     "data": ""
 }
+```
+## 後台使用者系統權限
+#### 後台人員-登入
+```
+[API_URL]: /api/backstage-login
+[Method]: POST
+[Header]:
+  Accept application/json (允許接受 json 格式)
+[Input]:
+  {
+    "username": "admin",
+    "password": "123456"
+  }
+[成功回應]:
+  {
+    "success": true,
+    "message": "登入成功",
+    "data": {
+        "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczpcL1wvN3RlYS1iYWNrLnRlc3RcL2FwaVwvbG9naW4iLCJpYXQiOjE1NjA0MDc1MzQsImV4cCI6MTU2MDQxMTEzNCwibmJmIjoxNTYwNDA3NTM0LCJqdGkiOiJDa2NMTVNXcXVlM0pZU1JyIiwic3ViIjoyNDcsInBydiI6ImY5MzA3ZWI1ZjI5YzcyYTkwZGJhYWVmMGUyNmYwMjYyZWRlODZmNTUifQ.d2lTt7Bxuo7Nbdq014hyQqvc3fo_fFVZsLxQd3yY9t8"
+    }
+  }
+[失敗回應]:
+  {
+    "success": false,
+    "message": "帳號或密碼錯誤",
+    "data": ""
+  }
+```
+#### 後台人員-登出
+```
+[API_URL]: /api/backstage-logout
+[Method]: POST
+[Header]:
+  Accept : application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
+[Input]:
+  {
+  }
+[成功回應]:
+  {
+    "success": true,
+    "message": "登出成功",
+    "data": ""
+  }
+[失敗回應]:
+  {
+    "success": false,
+    "message": "Token Signature could not be verified.",
+    "data": ""
+  }
 ```
 ## 系統服務
 #### 系統服務-取得系統服務狀態
