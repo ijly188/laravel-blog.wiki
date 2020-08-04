@@ -5,6 +5,7 @@
 2. [前台會員-登出](#前台會員-登出)
 3. [前台會員-寄送手機驗證碼](#前台會員-寄送手機驗證碼)
 4. [前台會員-確認手機及驗證碼](#前台會員-確認手機及驗證碼)
+5. [前台會員-送出註冊資訊](#前台會員-送出註冊資訊)
 
 ##### 上傳圖片
 1. [上傳圖片](#上傳圖片-上傳圖片)
@@ -127,7 +128,7 @@
     "data": ""
   }
 ```
-## 前台會員-確認手機及驗證碼
+#### 前台會員-確認手機及驗證碼
 ```
 [API_URL]: /api/register/check-register-code
 [Method]: POST
@@ -157,6 +158,42 @@
     "data": ""
   }
 ```
+#### 前台會員-送出註冊資訊
+```
+[API_URL]: /api/register/register
+[Method]: POST
+[Header]:
+  Accept application/json (允許接受 json 格式)
+[Input]:
+  {
+    "username":"test123456",           //必填
+    "name":"測試",                     //選填
+    "password":"123456",              //必填
+    "password_confirmation":"123456"  //必填
+    "sex":"male",                     //選填,男：male、女：female、null
+    "phone":"0912345678",             //必填
+    "validator_code":"123456",       //必填
+  }
+[Output]:
+  result:
+    true 成功
+    false 失敗
+  message:
+    未知的訊息
+[成功回應]:
+  {
+    "success": true,
+    "message": "註冊成功",
+    "data": ""
+  }
+[失敗回應]:
+  {
+    "success": false,
+    "message": "手機號碼錯誤，查無資料。",
+    "data": ""
+  }
+```
+
 ## 系統服務
 #### 系統服務-取得系統服務狀態
 ```
@@ -207,6 +244,7 @@
     "data": ""
 }
 ```
+
 ## 後台使用者系統權限
 #### 後台人員-登入
 ```
@@ -335,6 +373,7 @@
     "data": ""
   }
 ```
+
 ## 會員列表
 #### 會員列表-獲取所有會員資訊
 ```
