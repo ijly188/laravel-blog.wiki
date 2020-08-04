@@ -6,6 +6,8 @@
 3. [前台會員-寄送手機驗證碼](#前台會員-寄送手機驗證碼)
 4. [前台會員-確認手機及驗證碼](#前台會員-確認手機及驗證碼)
 5. [前台會員-送出註冊資訊](#前台會員-送出註冊資訊)
+6. [前台會員-傳送忘記密碼手機驗證碼](#前台會員-傳送忘記密碼手機驗證碼)
+7. [前台會員-確認忘記密碼驗證資訊](#前台會員-確認忘記密碼驗證資訊)
 
 ##### 上傳圖片
 1. [上傳圖片](#上傳圖片-上傳圖片)
@@ -190,6 +192,72 @@
   {
     "success": false,
     "message": "手機號碼錯誤，查無資料。",
+    "data": ""
+  }
+```
+#### 前台會員-傳送忘記密碼手機驗證碼
+```
+[API_URL]: /api/send-forgot-password-sms
+[Method]: POST
+[Header]:
+  Accept application/json (允許接受 json 格式)
+[Input]:
+  {
+    "username": "test123456",
+    "phone": "0912345678"
+  }
+[Output]:
+  result:
+    true  成功
+    false 失敗
+  message:
+    未知的訊息
+[成功回應]:
+  {
+    "success": true,
+    "message": "發送成功",
+    "data": ""
+  }
+[失敗回應]:
+  {
+    "success": false,
+    "message": "驗證碼發送頻繁，請過123秒再試。",
+    "data": ""
+  }
+  {
+    "success": false,
+    "message": "會員資訊錯誤",
+    "data": ""
+  }
+```
+#### 前台會員-確認忘記密碼驗證資訊
+```
+[API_URL]: /api/check-forgot-password-code
+[Method]: POST
+[Header]:
+  Accept application/json (允許接受 json 格式)
+[Input]:
+  {
+    "username": "test123456",
+    "phone": "0912345678",
+    "validator_code":"123456"
+  }
+[Output]:
+  result:
+    true  成功
+    false 失敗
+  message:
+    未知的訊息
+[成功回應]:
+  {
+    "success": true,
+    "message": "資料正確驗證成功進入重設密碼頁",
+    "data": ""
+  }
+[失敗回應]:
+  {
+    "success": false,
+    "message": "查無此帳號",
     "data": ""
   }
 ```
