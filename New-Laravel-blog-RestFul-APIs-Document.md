@@ -1,6 +1,6 @@
 # Laravel-blog Restful APIs Document
 
-##### 前台會員登入
+##### 前台會員
 1. [前台會員-登入](#前台會員-登入)
 2. [前台會員-登出](#前台會員-登出)
 3. [前台會員-寄送手機驗證碼](#前台會員-寄送手機驗證碼)
@@ -9,6 +9,7 @@
 6. [前台會員-傳送忘記密碼手機驗證碼](#前台會員-傳送忘記密碼手機驗證碼)
 7. [前台會員-確認忘記密碼驗證資訊](#前台會員-確認忘記密碼驗證資訊)
 8. [前台會員-忘記密碼設定新密碼](#前台會員-忘記密碼設定新密碼)
+9. [前台會員-文章列表](#前台會員-文章列表)
 
 ##### 上傳圖片
 1. [上傳圖片](#上傳圖片-上傳圖片)
@@ -293,6 +294,279 @@
     "success": false,
     "message": "帳號輸入錯誤",
     "data": ""
+  }
+```
+#### 前台會員-文章列表
+```
+[API_URL]: /api/articles-list
+[Method]: GET
+[Header]:
+  Accept application/json (允許接受 json 格式)
+[Input]:
+  {
+    
+  }
+[Output]:
+  result:
+    true  成功
+    false 失敗
+  message:
+    未知的訊息
+[成功回應]:
+  {
+    "success": true,
+    "message": "成功顯示文章列表",
+    "data": {
+        "pagination": {
+            "current_page": 1,
+            "total_page": 7,
+            "has_pre": false,
+            "has_next": 2
+        },
+        "article_list": [
+            {
+                "id": 199,
+                "member_id": "0",
+                "title": "autem",
+                "content": "Nobis id consectetur et sunt. Beatae culpa dolor et accusamus occaecati tempora. Asperiores impedit enim doloremque explicabo. Numquam nisi dolorem officiis.",
+                "content_image_url": "\"http://www.brekke.com/eum-exercitationem-libero-nobis-quaerat-sed.html\""
+            },
+            {
+                "id": 198,
+                "member_id": "1",
+                "title": "ut",
+                "content": "Molestiae vel id fugiat quisquam nihil. Accusamus dolorem quaerat qui. Maxime ex sed voluptates distinctio iste dolorem sit cum. Accusamus aut doloremque ut ex at sapiente.",
+                "content_image_url": "\"https://www.goyette.com/velit-excepturi-eum-doloremque-deleniti-aut-alias\""
+            },
+            {
+                "id": 196,
+                "member_id": "10",
+                "title": "excepturi",
+                "content": "Unde tempora accusamus fugit cupiditate. Est molestiae qui facilis natus quasi corporis vitae. Laboriosam aut temporibus et quae ipsam voluptas. Beatae architecto alias fugiat delectus.",
+                "content_image_url": "\"http://www.little.com/culpa-non-molestiae-iure-enim-quia-numquam-vero\""
+            },
+            {
+                "id": 195,
+                "member_id": "5",
+                "title": "quia",
+                "content": "Tenetur repellat quidem quo et ullam. Dolores qui corrupti rerum dolor hic omnis. Impedit quis est iusto aperiam. Velit occaecati consequatur quia porro aut et.",
+                "content_image_url": "\"https://monahan.com/eum-est-dolor-ut.html\""
+            },
+            {
+                "id": 193,
+                "member_id": "3",
+                "title": "consequatur",
+                "content": "Occaecati dicta voluptatem asperiores reiciendis est. Delectus non ut quasi culpa sit. Excepturi eos excepturi molestiae repellat. Itaque eveniet sed nesciunt quo.",
+                "content_image_url": "\"http://jast.info/consequuntur-ut-quis-quo-non-ad.html\""
+            },
+            {
+                "id": 192,
+                "member_id": "10",
+                "title": "id",
+                "content": "Ab qui assumenda nostrum aliquid nisi quae. Qui voluptas assumenda explicabo maxime voluptas cum illo. Velit nobis perferendis vero fuga consequatur ullam sapiente. Quidem autem qui enim quis.",
+                "content_image_url": "\"https://cole.com/optio-sequi-ipsum-ad.html\""
+            },
+            {
+                "id": 191,
+                "member_id": "7",
+                "title": "qui",
+                "content": "Sit quia sed ducimus quia. Ipsa omnis aut qui eum. Quisquam quos rem aliquid eos dolor.",
+                "content_image_url": "\"http://www.franecki.org/eveniet-molestiae-molestiae-earum-id-unde-maiores-sed.html\""
+            },
+            {
+                "id": 190,
+                "member_id": "2",
+                "title": "minima",
+                "content": "Et tempore tempora aut quis ut dolores commodi nam. Dolorem quae maiores asperiores. Minus dolorum omnis rem non fugit quod explicabo.",
+                "content_image_url": "\"http://prosacco.com/est-quibusdam-atque-sunt-provident-nisi-sed\""
+            },
+            {
+                "id": 189,
+                "member_id": "6",
+                "title": "reprehenderit",
+                "content": "Voluptatibus et sequi minus ex doloribus sunt enim. Provident nam in sapiente id. Est occaecati voluptatem quod harum iusto eius consequatur nam. Consequatur tempore nostrum repudiandae.",
+                "content_image_url": "\"http://kirlin.com/dicta-omnis-explicabo-rerum-molestiae-esse-excepturi-iure-sapiente\""
+            },
+            {
+                "id": 188,
+                "member_id": "2",
+                "title": "enim",
+                "content": "Doloribus ab incidunt aperiam sed aspernatur molestiae est odit. Nihil nihil quos dolorem qui. Rerum voluptatum ad possimus ullam sed voluptas eligendi. Est sapiente vero a omnis nam.",
+                "content_image_url": "\"http://raynor.com/praesentium-enim-eaque-exercitationem-dolores-dolor-inventore\""
+            },
+            {
+                "id": 183,
+                "member_id": "0",
+                "title": "qui",
+                "content": "Rerum consequuntur sunt possimus enim minus dolor nihil. Est est in aut doloribus. Debitis amet ea ducimus officia modi beatae sunt quos. Quia et necessitatibus qui nostrum error.",
+                "content_image_url": "\"http://www.swaniawski.biz/aut-reprehenderit-dolorem-asperiores-et.html\""
+            },
+            {
+                "id": 179,
+                "member_id": "9",
+                "title": "pariatur",
+                "content": "Mollitia quisquam vel sunt aut eveniet consequatur sunt aut. Recusandae quo qui sequi voluptatum tempora architecto quas. Voluptas est non corrupti repellendus accusantium possimus veritatis.",
+                "content_image_url": "\"https://langosh.info/rerum-officiis-ad-nulla-architecto-autem.html\""
+            },
+            {
+                "id": 178,
+                "member_id": "9",
+                "title": "veritatis",
+                "content": "Quibusdam dolorum qui et voluptatibus sed voluptatem et. Illo minus cupiditate impedit deleniti autem et culpa voluptate.",
+                "content_image_url": "\"http://www.gerlach.com/est-id-quod-placeat-nostrum-ad\""
+            },
+            {
+                "id": 176,
+                "member_id": "1",
+                "title": "dolores",
+                "content": "Itaque praesentium cumque possimus ex totam accusantium. Sed sunt deleniti quae. Consequatur est dicta molestias maxime quis earum repellendus.",
+                "content_image_url": "\"http://www.heaney.com/molestias-eum-voluptas-facilis-perferendis-minima-illo-aut.html\""
+            },
+            {
+                "id": 175,
+                "member_id": "7",
+                "title": "minus",
+                "content": "Doloribus recusandae placeat consectetur qui quisquam atque inventore autem. Nesciunt vero consequatur quia molestiae consequatur. Et distinctio excepturi ea.",
+                "content_image_url": "\"http://denesik.com/\""
+            }
+        ]
+    }
+}
+[失敗回應]:
+  {
+    'success' => false,
+    'message' => '格式錯誤',
+    'data' => '',
+  }
+```
+#### 前台會員-個人文章列表
+```
+[API_URL]: /api/articles-list
+[Method]: GET
+[Header]:
+  Accept application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
+[Input]:
+  {
+    
+  }
+[Output]:
+  result:
+    true  成功
+    false 失敗
+  message:
+    未知的訊息
+[成功回應]:
+{
+    "success": true,
+    "message": "成功顯示文章列表",
+    "data": {
+        "pagination": {
+            "current_page": 1,
+            "total_page": 1,
+            "has_pre": false,
+            "has_next": false
+        },
+        "article_list": [
+            {
+                "id": 162,
+                "member_id": "4",
+                "title": "unde",
+                "content": "Qui consequatur eius omnis aut quia accusantium. Tempora dignissimos eveniet illum. Illum iusto ut rem ut id. Eum molestiae doloribus quo quidem doloribus quia.",
+                "content_image_url": "\"http://beier.biz/voluptatem-et-ducimus-impedit-nobis-et-officia-sunt-sed.html\""
+            },
+            {
+                "id": 153,
+                "member_id": "4",
+                "title": "expedita",
+                "content": "Doloribus iusto vel et odit sapiente temporibus soluta et. Consequatur quia inventore qui necessitatibus. Exercitationem molestias corrupti aut nihil iusto deleniti autem aut.",
+                "content_image_url": "\"http://ohara.org/dolorem-eius-eum-qui-modi-rerum\""
+            },
+            {
+                "id": 147,
+                "member_id": "4",
+                "title": "aliquid",
+                "content": "Quibusdam sed voluptatum quo quaerat. Sit ipsam neque cupiditate aut praesentium modi. Ex iste ut et. Nesciunt ipsum excepturi neque. Odio blanditiis blanditiis nostrum dignissimos.",
+                "content_image_url": "\"http://turner.biz/est-eaque-cum-est\""
+            },
+            {
+                "id": 146,
+                "member_id": "4",
+                "title": "vel",
+                "content": "Dolorem et neque aut quidem nihil dolorum soluta. Cumque beatae atque excepturi molestiae. Aut tempore in modi omnis voluptas. Cupiditate dolores similique in possimus modi qui nam voluptate.",
+                "content_image_url": "\"https://www.stamm.info/et-ipsa-rerum-aut-illo-odit-omnis\""
+            },
+            {
+                "id": 139,
+                "member_id": "4",
+                "title": "quia",
+                "content": "Atque magni cupiditate ipsam similique omnis suscipit. Reprehenderit ad suscipit perferendis officiis soluta.",
+                "content_image_url": "\"http://walsh.com/voluptas-incidunt-repellat-veritatis-deleniti\""
+            },
+            {
+                "id": 124,
+                "member_id": "4",
+                "title": "minima",
+                "content": "Temporibus voluptas officia ipsam sit quos consequatur nulla. Aut ut quia est. Et fuga voluptatibus minima soluta provident error.",
+                "content_image_url": "\"http://gulgowski.com/repudiandae-ut-facilis-ipsa-omnis-ad-sunt-in-aut.html\""
+            },
+            {
+                "id": 93,
+                "member_id": "4",
+                "title": "minima",
+                "content": "Qui expedita quia modi est ut aut quam. Mollitia dolores occaecati doloremque sit reprehenderit ullam.",
+                "content_image_url": "\"http://www.satterfield.biz/\""
+            },
+            {
+                "id": 51,
+                "member_id": "4",
+                "title": "pariatur",
+                "content": "Distinctio aliquam recusandae nulla non a voluptatem officia. Repellat accusantium id qui. Dolorum ut quaerat quia omnis.",
+                "content_image_url": "\"http://www.ratke.com/et-sunt-voluptatem-sint-molestiae-dicta\""
+            },
+            {
+                "id": 42,
+                "member_id": "4",
+                "title": "eveniet",
+                "content": "Vitae consequatur natus consequuntur velit soluta. Ut eum reprehenderit non autem officiis molestias. Porro nostrum sed qui voluptates repellat et illo facilis.",
+                "content_image_url": "\"http://www.lueilwitz.com/minima-et-hic-quidem-amet-sed-inventore.html\""
+            },
+            {
+                "id": 31,
+                "member_id": "4",
+                "title": "mollitia",
+                "content": "Cum nostrum dolor nemo rerum. Voluptatem ex unde ut aut et. Mollitia sed facilis officiis saepe sed voluptatem beatae voluptatem. Aut qui sit corporis officiis.",
+                "content_image_url": "\"http://klocko.org/\""
+            },
+            {
+                "id": 12,
+                "member_id": "4",
+                "title": "facilis",
+                "content": "Autem porro ab laboriosam. Dolorum expedita iusto ab corporis.",
+                "content_image_url": "\"https://boehm.com/harum-maxime-atque-non-occaecati-temporibus.html\""
+            },
+            {
+                "id": 11,
+                "member_id": "4",
+                "title": "et",
+                "content": "Corporis excepturi ut inventore blanditiis odit ducimus ipsum. Saepe error molestias est ut corrupti aut tenetur. Rerum non et quo repudiandae quo est sunt unde.",
+                "content_image_url": "\"https://frami.com/velit-illum-consequatur-nostrum-aut.html\""
+            },
+            {
+                "id": 9,
+                "member_id": "4",
+                "title": "ullam",
+                "content": "Quia voluptas dolores asperiores ea consequatur quisquam. Ad est in molestiae dolores.",
+                "content_image_url": "\"http://franecki.biz/\""
+            }
+        ]
+    }
+}
+[失敗回應]:
+  {
+    'success' => false,
+    'message' => '格式錯誤',
+    'data' => '',
   }
 ```
 
