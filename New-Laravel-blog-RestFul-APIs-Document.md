@@ -4,6 +4,7 @@
 1. [前台會員-登入](#前台會員-登入)
 2. [前台會員-登出](#前台會員-登出)
 3. [前台會員-寄送手機驗證碼](#前台會員-寄送手機驗證碼)
+4. [前台會員-確認手機及驗證碼](#前台會員-確認手機及驗證碼)
 
 ##### 上傳圖片
 1. [上傳圖片](#上傳圖片-上傳圖片)
@@ -123,6 +124,36 @@
   {
     "success": false,
     "message": "驗證碼發送頻繁，請過123秒再試"
+    "data": ""
+  }
+```
+## 前台會員-確認手機及驗證碼
+```
+[API_URL]: /api/register/check-register-code
+[Method]: POST
+[Header]:
+  Accept application/json (允許接受 json 格式)
+[Input]:
+  {
+    "phone": "0960123456",
+    "validator_code": "123456"
+  }
+[Output]:
+  result:
+    true 成功
+    false 失敗
+  message:
+    未知的訊息
+[成功回應]:
+  {
+    "success": true,
+    "message": "進入設定帳戶資料頁面",
+    "data": ""
+  }
+[失敗回應]:
+  {
+    "success": false,
+    "message": "手機或驗證碼輸入錯誤"
     "data": ""
   }
 ```
