@@ -50,16 +50,16 @@
     "data": ""
 }
 ```
-## 後台使用者系統權限
-#### 後台人員-登入
+## 前台會員權限
+#### 前台人員-登入
 ```
-[API_URL]: /api/backstage-login
+[API_URL]: /api/login
 [Method]: POST
 [Header]:
   Accept application/json (允許接受 json 格式)
 [Input]:
   {
-    "username": "admin",
+    "username": "test",
     "password": "123456"
   }
 [成功回應]:
@@ -77,9 +77,9 @@
     "data": ""
   }
 ```
-#### 後台人員-登出
+#### 前台人員-登出
 ```
-[API_URL]: /api/backstage-logout
+[API_URL]: /api/logout
 [Method]: POST
 [Header]:
   Accept : application/json (允許接受 json 格式)
