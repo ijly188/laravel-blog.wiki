@@ -10,7 +10,9 @@
 7. [前台會員-確認忘記密碼驗證資訊](#前台會員-確認忘記密碼驗證資訊)
 8. [前台會員-忘記密碼設定新密碼](#前台會員-忘記密碼設定新密碼)
 9. [前台會員-文章列表](#前台會員-文章列表)
-9. [前台會員-個人文章列表](#前台會員-個人文章列表)
+10. [前台會員-個人文章列表](#前台會員-個人文章列表)
+11. [前台會員-個人文章細節](#前台會員-個人文章細節)
+12. [前台會員-新增個人文章](#前台會員-新增個人文章)
 
 ##### 上傳圖片
 1. [上傳圖片](#上傳圖片-上傳圖片)
@@ -570,9 +572,9 @@
     'data' => '',
   }
 ```
-#### 前台會員-個人文章列表
+#### 前台會員-個人文章細節
 ```
-[API_URL]: /article-detail/{articleId}
+[API_URL]: /api/article-detail/{articleId}
 [Method]: GET
 [Header]:
   Accept application/json (允許接受 json 格式)
@@ -589,107 +591,13 @@
 [成功回應]:
 {
     "success": true,
-    "message": "成功顯示文章列表",
+    "message": "成功顯示會員詳細資訊",
     "data": {
-        "pagination": {
-            "current_page": 1,
-            "total_page": 1,
-            "has_pre": false,
-            "has_next": false
-        },
-        "article_list": [
-            {
-                "id": 162,
-                "member_id": "4",
-                "title": "unde",
-                "content": "Qui consequatur eius omnis aut quia accusantium. Tempora dignissimos eveniet illum. Illum iusto ut rem ut id. Eum molestiae doloribus quo quidem doloribus quia.",
-                "content_image_url": "\"http://beier.biz/voluptatem-et-ducimus-impedit-nobis-et-officia-sunt-sed.html\""
-            },
-            {
-                "id": 153,
-                "member_id": "4",
-                "title": "expedita",
-                "content": "Doloribus iusto vel et odit sapiente temporibus soluta et. Consequatur quia inventore qui necessitatibus. Exercitationem molestias corrupti aut nihil iusto deleniti autem aut.",
-                "content_image_url": "\"http://ohara.org/dolorem-eius-eum-qui-modi-rerum\""
-            },
-            {
-                "id": 147,
-                "member_id": "4",
-                "title": "aliquid",
-                "content": "Quibusdam sed voluptatum quo quaerat. Sit ipsam neque cupiditate aut praesentium modi. Ex iste ut et. Nesciunt ipsum excepturi neque. Odio blanditiis blanditiis nostrum dignissimos.",
-                "content_image_url": "\"http://turner.biz/est-eaque-cum-est\""
-            },
-            {
-                "id": 146,
-                "member_id": "4",
-                "title": "vel",
-                "content": "Dolorem et neque aut quidem nihil dolorum soluta. Cumque beatae atque excepturi molestiae. Aut tempore in modi omnis voluptas. Cupiditate dolores similique in possimus modi qui nam voluptate.",
-                "content_image_url": "\"https://www.stamm.info/et-ipsa-rerum-aut-illo-odit-omnis\""
-            },
-            {
-                "id": 139,
-                "member_id": "4",
-                "title": "quia",
-                "content": "Atque magni cupiditate ipsam similique omnis suscipit. Reprehenderit ad suscipit perferendis officiis soluta.",
-                "content_image_url": "\"http://walsh.com/voluptas-incidunt-repellat-veritatis-deleniti\""
-            },
-            {
-                "id": 124,
-                "member_id": "4",
-                "title": "minima",
-                "content": "Temporibus voluptas officia ipsam sit quos consequatur nulla. Aut ut quia est. Et fuga voluptatibus minima soluta provident error.",
-                "content_image_url": "\"http://gulgowski.com/repudiandae-ut-facilis-ipsa-omnis-ad-sunt-in-aut.html\""
-            },
-            {
-                "id": 93,
-                "member_id": "4",
-                "title": "minima",
-                "content": "Qui expedita quia modi est ut aut quam. Mollitia dolores occaecati doloremque sit reprehenderit ullam.",
-                "content_image_url": "\"http://www.satterfield.biz/\""
-            },
-            {
-                "id": 51,
-                "member_id": "4",
-                "title": "pariatur",
-                "content": "Distinctio aliquam recusandae nulla non a voluptatem officia. Repellat accusantium id qui. Dolorum ut quaerat quia omnis.",
-                "content_image_url": "\"http://www.ratke.com/et-sunt-voluptatem-sint-molestiae-dicta\""
-            },
-            {
-                "id": 42,
-                "member_id": "4",
-                "title": "eveniet",
-                "content": "Vitae consequatur natus consequuntur velit soluta. Ut eum reprehenderit non autem officiis molestias. Porro nostrum sed qui voluptates repellat et illo facilis.",
-                "content_image_url": "\"http://www.lueilwitz.com/minima-et-hic-quidem-amet-sed-inventore.html\""
-            },
-            {
-                "id": 31,
-                "member_id": "4",
-                "title": "mollitia",
-                "content": "Cum nostrum dolor nemo rerum. Voluptatem ex unde ut aut et. Mollitia sed facilis officiis saepe sed voluptatem beatae voluptatem. Aut qui sit corporis officiis.",
-                "content_image_url": "\"http://klocko.org/\""
-            },
-            {
-                "id": 12,
-                "member_id": "4",
-                "title": "facilis",
-                "content": "Autem porro ab laboriosam. Dolorum expedita iusto ab corporis.",
-                "content_image_url": "\"https://boehm.com/harum-maxime-atque-non-occaecati-temporibus.html\""
-            },
-            {
-                "id": 11,
-                "member_id": "4",
-                "title": "et",
-                "content": "Corporis excepturi ut inventore blanditiis odit ducimus ipsum. Saepe error molestias est ut corrupti aut tenetur. Rerum non et quo repudiandae quo est sunt unde.",
-                "content_image_url": "\"https://frami.com/velit-illum-consequatur-nostrum-aut.html\""
-            },
-            {
-                "id": 9,
-                "member_id": "4",
-                "title": "ullam",
-                "content": "Quia voluptas dolores asperiores ea consequatur quisquam. Ad est in molestiae dolores.",
-                "content_image_url": "\"http://franecki.biz/\""
-            }
-        ]
+        "username": "clifford30",
+        "title": "consectetur",
+        "content": "Sit sed quo velit porro ut. Aliquid eius aliquam dignissimos est dolore dolor. Rerum et est mollitia assumenda.",
+        "content_image_url": "\"http://wisoky.biz/\"",
+        "is_active": 0
     }
 }
 [失敗回應]:
@@ -698,7 +606,42 @@
     'message' => '格式錯誤',
     'data' => '',
   }
+  {
+    "success": true,
+    "message": "查無此會員或文章",
+    "data": ""
+}
 ```
+#### 前台會員-新增個人文章
+```
+[API_URL]: /api/create-article
+[Method]: POST
+[Header]:
+  Accept application/json (允許接受 json 格式)
+[Input]:
+  {
+    title: '123456',
+    content: '1234455',
+    content_image_url: ''
+  }
+[Output]:
+  result:
+    true  成功
+    false 失敗
+  message:
+    未知的訊息
+[成功回應]:
+{
+    "success": true,
+    "message": "新增文章成功",
+    "data": ""
+}
+[失敗回應]:
+  {
+    
+  }
+```
+
 
 ## 系統服務
 #### 系統服務-取得系統服務狀態
