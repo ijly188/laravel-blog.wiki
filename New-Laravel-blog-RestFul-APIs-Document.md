@@ -8,6 +8,7 @@
 5. [前台會員-送出註冊資訊](#前台會員-送出註冊資訊)
 6. [前台會員-傳送忘記密碼手機驗證碼](#前台會員-傳送忘記密碼手機驗證碼)
 7. [前台會員-確認忘記密碼驗證資訊](#前台會員-確認忘記密碼驗證資訊)
+8. [前台會員-忘記密碼設定新密碼](#前台會員-忘記密碼設定新密碼)
 
 ##### 上傳圖片
 1. [上傳圖片](#上傳圖片-上傳圖片)
@@ -258,6 +259,39 @@
   {
     "success": false,
     "message": "查無此帳號",
+    "data": ""
+  }
+```
+#### 前台會員-忘記密碼設定新密碼
+```
+[API_URL]: /api/reset-password
+[Method]: POST
+[Header]:
+  Accept application/json (允許接受 json 格式)
+[Input]:
+  {
+    "username": "test123456",
+    "phone": "0912345678",
+    "password": "654321",
+    "password_confirmation": "654321",
+    "validator_code": "123456",
+  }
+[Output]:
+  result:
+    true  成功
+    false 失敗
+  message:
+    未知的訊息
+[成功回應]:
+  {
+    "success": true,
+    "message": "重設密碼成功",
+    "data": ""
+  }
+[失敗回應]:
+  {
+    "success": false,
+    "message": "帳號輸入錯誤",
     "data": ""
   }
 ```
