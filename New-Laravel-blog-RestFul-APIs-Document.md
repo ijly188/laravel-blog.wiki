@@ -2,6 +2,8 @@
 
 ##### 前台會員登入
 1. [前台會員-登入](#前台會員-登入)
+2. [前台會員-登出](#前台會員-登出)
+3. [前台會員-寄送手機驗證碼](#前台會員-寄送手機驗證碼)
 
 ##### 上傳圖片
 1. [上傳圖片](#上傳圖片-上傳圖片)
@@ -97,6 +99,30 @@
   {
     "success": false,
     "message": "Token Signature could not be verified.",
+    "data": ""
+  }
+```
+#### 前台會員-寄送手機驗證碼
+```
+[API_URL]: /send-phone-sms
+[Method]: POST
+[Header]:
+  Accept : application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
+[Input]:
+  {
+      "phone": "0960123456"
+  }
+[成功回應]:
+  {
+    "success": true,
+    "message": "登出成功",
+    "data": ""
+  }
+[失敗回應]:
+  {
+    "success": false,
+    "message": "驗證碼發送頻繁，請過123秒再試"
     "data": ""
   }
 ```
