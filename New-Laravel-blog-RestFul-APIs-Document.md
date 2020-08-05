@@ -1287,6 +1287,60 @@
     "data":
   }
 ```
+#### 後台使用者-更新後台使用者
+```
+[API_URL]: /api/update-systemuser-detail/{systemUserId}
+[Method]: POST
+[Header]:
+  Accept: application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
+[Input]:
+  {
+      eip_member_id: X123456789,
+      username: test123456,
+      password: 123456,
+      password_confirmation: 123456,
+      is_active: 1
+  }
+
+[成功回應]:
+  {
+    "success": true,
+    "message": "更新後台使用者成功",
+    "data": ""
+}
+[失敗回應]:
+  {
+    'success' => false,
+    'message' => 'The data format is invalid.',
+    'data' => '',
+  }
+```
+#### 後台使用者-刪除後台使用者
+```
+[API_URL]: /api/update-systemuser-detail/{systemUserId}
+[Method]: POST
+[Header]:
+  Accept: application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
+[Input]:
+  {
+      systemUserId: 1
+  }
+
+[成功回應]:
+  {
+    "success": true,
+    "message": "刪除後台使用者成功",
+    "data": ""
+}
+[失敗回應]:
+  {
+    'success' => false,
+    'message' => 'The data format is invalid.',
+    'data' => '',
+  }
+```
 
 #### 後台會員-新增個人文章
 ```
