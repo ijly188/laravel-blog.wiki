@@ -13,6 +13,8 @@
 10. [前台會員-個人文章列表](#前台會員-個人文章列表)
 11. [前台會員-個人文章細節](#前台會員-個人文章細節)
 12. [前台會員-新增個人文章](#前台會員-新增個人文章)
+13. [前台會員-修改個人文章](#前台會員-修改個人文章)
+14. [前台會員-刪除個人文章](#前台會員-刪除個人文章)
 
 ##### 上傳圖片
 1. [上傳圖片](#上傳圖片-上傳圖片)
@@ -578,6 +580,7 @@
 [Method]: GET
 [Header]:
   Accept application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
 [Input]:
   {
     articleId : 就是文章的article
@@ -618,6 +621,7 @@
 [Method]: POST
 [Header]:
   Accept application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
 [Input]:
   {
     title: '123456',
@@ -641,7 +645,67 @@
     
   }
 ```
-
+#### 前台會員-更新個人文章
+```
+[API_URL]: /api/update-article/{articleId}
+[Method]: POST
+[Header]:
+  Accept application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
+[Input]:
+  {
+    title: '123456',
+    content: '1234455',
+    content_image_url: '',
+    is_active: 1
+  }
+[Output]:
+  result:
+    true  成功
+    false 失敗
+  message:
+    未知的訊息
+[成功回應]:
+{
+    "success": true,
+    "message": "更新文章成功",
+    "data": ""
+}
+[失敗回應]:
+  {
+    
+  }
+```
+#### 前台會員-刪除個人文章
+```
+[API_URL]: /api/delete-article/{articleId}
+[Method]: POST
+[Header]:
+  Accept application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
+[Input]:
+  {
+    title: '123456',
+    content: '1234455',
+    content_image_url: ''
+  }
+[Output]:
+  result:
+    true  成功
+    false 失敗
+  message:
+    未知的訊息
+[成功回應]:
+{
+    "success": true,
+    "message": "刪除文章成功",
+    "data": ""
+}
+[失敗回應]:
+  {
+    
+  }
+```
 
 ## 系統服務
 #### 系統服務-取得系統服務狀態
