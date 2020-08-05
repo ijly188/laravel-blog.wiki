@@ -645,7 +645,7 @@
     
   }
 ```
-#### 前台會員-更新個人文章
+#### 前台會員-修改個人文章
 ```
 [API_URL]: /api/update-article/{articleId}
 [Method]: POST
