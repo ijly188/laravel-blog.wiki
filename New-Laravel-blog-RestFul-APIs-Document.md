@@ -35,6 +35,10 @@
 3. [會員列表-獲取搜尋會員資料](#會員列表-獲取搜尋會員資料)
 4. [會員列表-修改會員詳細資料](#會員列表-修改會員詳細資料)
 5. [會員列表-刪除會員](#會員列表-刪除會員)
+##### 後台文章管理
+1. [後台會員-新增個人文章](#後台會員-新增個人文章)
+2. [後台會員-修改個人文章](#後台會員-修改個人文章)
+3. [後台會員-刪除個人文章](#後台會員-刪除個人文章)
 ##### 系統維護管理
 
 ## 上傳圖片
@@ -1072,5 +1076,98 @@
     "success" => true,
     "message" => "更新會員資料失敗",
     "data":
+  }
+```
+
+#### 後台會員-新增個人文章
+```
+[API_URL]: /api/root-post-article
+[Method]: POST
+[Header]:
+  Accept application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
+[Input]:
+  {
+    member_id: 1,
+    title: '123456',
+    content: '1234455',
+    content_image_url: ''
+  }
+[Output]:
+  result:
+    true  成功
+    false 失敗
+  message:
+    未知的訊息
+[成功回應]:
+{
+    "success": true,
+    "message": "新增文章成功",
+    "data": ""
+}
+[失敗回應]:
+  {
+    
+  }
+```
+#### 後台會員-修改個人文章
+```
+[API_URL]: /api/update-article/{articleId}
+[Method]: POST
+[Header]:
+  Accept application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
+[Input]:
+  {
+    member_id: 1,
+    title: '123456',
+    content: '1234455',
+    content_image_url: '',
+    is_active: 1
+  }
+[Output]:
+  result:
+    true  成功
+    false 失敗
+  message:
+    未知的訊息
+[成功回應]:
+{
+    "success": true,
+    "message": "更新文章成功",
+    "data": ""
+}
+[失敗回應]:
+  {
+    
+  }
+```
+#### 後台會員-刪除個人文章
+```
+[API_URL]: /api/delete-article/{articleId}
+[Method]: POST
+[Header]:
+  Accept application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
+[Input]:
+  {
+    {articleId} = 1,
+    member_id: 1,
+  }
+[Output]:
+  result:
+    true  成功
+    false 失敗
+  message:
+    未知的訊息
+[成功回應]:
+{
+    "success": true,
+    "message": "刪除文章成功",
+    "data": ""
+}
+[失敗回應]:
+  {
+    
   }
 ```
