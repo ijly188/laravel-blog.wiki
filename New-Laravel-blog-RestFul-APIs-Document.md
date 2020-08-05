@@ -34,7 +34,15 @@
 3. [會員列表-獲取搜尋會員資料](#會員列表-獲取搜尋會員資料)
 4. [會員列表-修改會員詳細資料](#會員列表-修改會員詳細資料)
 5. [會員列表-刪除會員](#會員列表-刪除會員)
+
 ##### 系統使用者管理
+1. [後台使用者-新增後台使用者](#後台使用者-新增後台使用者)
+2. [後台使用者-後台使用者列表](#後台使用者-後台使用者列表)
+3. [後台使用者-後台使用者細節](#後台使用者-後台使用者細節)
+4. [後台使用者-搜尋後台使用者](#後台使用者-搜尋後台使用者)
+5. [後台使用者-更新後台使用者](#後台使用者-更新後台使用者)
+6. [後台使用者-刪除後台使用者](#後台使用者-刪除後台使用者)
+
 ##### 後台文章管理
 1. [後台會員-新增個人文章](#後台會員-新增個人文章)
 2. [後台會員-修改個人文章](#後台會員-修改個人文章)
@@ -1075,6 +1083,207 @@
   {
     "success" => true,
     "message" => "更新會員資料失敗",
+    "data":
+  }
+```
+#### 後台使用者-新增後台使用者
+```
+[API_URL]: /api/create-systemuser
+[Method]: POST
+[Header]:
+  Accept: application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
+[Input]:
+  {
+
+  }
+
+[成功回應]:
+  {
+    "success" => true,
+    "message" => "新增後台使用者成功",
+    "data" => ''
+  }
+[失敗回應]:
+  {
+    'success' => false,
+    'message' => 'The data format is invalid.',
+    'data' => '',
+  }
+  {
+    "success" => true,
+    "message" => "新增後台使用者失敗",
+    "data":
+  }
+```
+#### 後台使用者-後台使用者列表
+```
+[API_URL]: /api/get-systemusers-list
+[Method]: GET
+[Header]:
+  Accept: application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
+[Input]:
+  {
+
+  }
+
+[成功回應]:
+  {
+    "success": true,
+    "message": "成功顯示會員列表",
+    "data": {
+        "pagination": {
+            "current_page": 1,
+            "total_page": 1,
+            "has_pre": false,
+            "has_next": false
+        },
+        "member_list": [
+            {
+                "id": 6,
+                "eip_member_id": "S123456789",
+                "username": "test",
+                "group": "Root",
+                "main_menu_id": "[\"1\", \"2\", \"3\"]",
+                "sub_menu_id": "[\"1\", \"2\", \"3\", \"4\", \"5\", \"6\", \"7\", \"8\", \"9\", \"10\", \"11\", \"12\", \"13\", \"14\", \"15\"]",
+                "functions": "[\"1\", \"2\", \"3\", \"4\", \"5\", \"6\", \"7\", \"8\", \"9\", \"10\", \"11\", \"12\", \"13\", \"14\", \"15\", \"16\", \"17\", \"18\", \"19\", \"20\", \"21\", \"22\", \"23\"]"
+            },
+            {
+                "id": 5,
+                "eip_member_id": "b195740560",
+                "username": "admin",
+                "group": "Root",
+                "main_menu_id": "[\"1\", \"2\", \"3\"]",
+                "sub_menu_id": "[\"1\", \"2\", \"3\", \"4\", \"5\", \"6\", \"7\", \"8\", \"9\", \"10\", \"11\", \"12\", \"13\", \"14\", \"15\"]",
+                "functions": "[\"1\", \"2\", \"3\", \"4\", \"5\", \"6\", \"7\", \"8\", \"9\", \"10\", \"11\", \"12\", \"13\", \"14\", \"15\", \"16\", \"17\", \"18\", \"19\", \"20\", \"21\", \"22\", \"23\"]"
+            },
+            {
+                "id": 4,
+                "eip_member_id": "j169377540",
+                "username": "cullen.schoen",
+                "group": "7teaCustomerServiceAllStores",
+                "main_menu_id": "[\"2\", \"3\"]",
+                "sub_menu_id": "[\"7\", \"10\"]",
+                "functions": "[\"2\", \"3\", \"4\", \"5\", \"6\", \"7\", \"8\", \"9\", \"10\", \"11\", \"13\", \"14\", \"15\", \"16\", \"17\", \"19\", \"20\", \"21\", \"22\", \"23\"]"
+            },
+            {
+                "id": 3,
+                "eip_member_id": "x350757593",
+                "username": "aryanna33",
+                "group": "7teaBrand",
+                "main_menu_id": "[]",
+                "sub_menu_id": "[\"2\", \"5\", \"10\", \"13\", \"14\"]",
+                "functions": "[\"1\", \"2\", \"4\", \"5\", \"8\", \"9\", \"10\", \"11\", \"13\", \"14\", \"15\", \"17\", \"19\", \"22\", \"23\"]"
+            },
+            {
+                "id": 2,
+                "eip_member_id": "e205307675",
+                "username": "streich.doug",
+                "group": "ParentCompanyMarketing",
+                "main_menu_id": "[\"1\"]",
+                "sub_menu_id": "[\"2\", \"4\", \"5\", \"10\", \"11\", \"12\", \"15\"]",
+                "functions": "[\"1\", \"2\", \"3\", \"4\", \"5\", \"7\", \"14\", \"15\", \"16\", \"17\", \"18\", \"19\", \"20\", \"21\", \"22\", \"23\"]"
+            },
+            {
+                "id": 1,
+                "eip_member_id": "u102578689",
+                "username": "pbarrows",
+                "group": "ParentCompanyManager",
+                "main_menu_id": "[\"3\"]",
+                "sub_menu_id": "[\"6\"]",
+                "functions": "[\"1\", \"2\", \"3\", \"4\", \"6\", \"7\", \"8\", \"9\", \"10\", \"11\", \"12\", \"16\", \"17\", \"19\", \"20\", \"21\", \"22\", \"23\"]"
+            }
+        ]
+    }
+}
+[失敗回應]:
+  {
+    'success' => false,
+    'message' => 'The data format is invalid.',
+    'data' => '',
+  }
+  {
+    "success" => false,
+    "message" => "格式錯誤",
+    "data":
+  }
+```
+#### 後台使用者-後台使用者細節
+```
+[API_URL]: /api/get-systemusers-list
+[Method]: GET
+[Header]:
+  Accept: application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
+[Input]:
+  {
+
+  }
+
+[成功回應]:
+  {
+    "success": true,
+    "message": "成功顯示會員詳細資訊",
+    "data": {
+        "id": 1,
+        "eip_member_id": "u102578689",
+        "username": "pbarrows",
+        "group": "ParentCompanyManager",
+        "main_menu_id": "[\"3\"]",
+        "sub_menu_id": "[\"6\"]",
+        "functions": "[\"1\", \"2\", \"3\", \"4\", \"6\", \"7\", \"8\", \"9\", \"10\", \"11\", \"12\", \"16\", \"17\", \"19\", \"20\", \"21\", \"22\", \"23\"]",
+        "is_active": 1
+    }
+}
+[失敗回應]:
+  {
+    'success' => false,
+    'message' => 'The data format is invalid.',
+    'data' => '',
+  }
+  {
+    "success" => false,
+    "message" => "格式錯誤",
+    "data":
+  }
+```
+#### 後台使用者-搜尋後台使用者
+```
+[API_URL]: /api/search-systemuser/{systemuserData}
+[Method]: GET
+[Header]:
+  Accept: application/json (允許接受 json 格式)
+  Authorization : Bearer <your-token>
+[Input]:
+  {
+      eip_member_id/username/group : pbarrows
+  }
+
+[成功回應]:
+  {
+    "success": true,
+    "message": "成功顯示會員詳細資訊",
+    "data": {
+        "id": 1,
+        "eip_member_id": "u102578689",
+        "username": "pbarrows",
+        "group": "ParentCompanyManager",
+        "main_menu_id": "[\"3\"]",
+        "sub_menu_id": "[\"6\"]",
+        "functions": "[\"1\", \"2\", \"3\", \"4\", \"6\", \"7\", \"8\", \"9\", \"10\", \"11\", \"12\", \"16\", \"17\", \"19\", \"20\", \"21\", \"22\", \"23\"]",
+        "is_active": 1
+    }
+}
+[失敗回應]:
+  {
+    'success' => false,
+    'message' => 'The data format is invalid.',
+    'data' => '',
+  }
+  {
+    "success" => false,
+    "message" => "請輸入搜尋條件",
     "data":
   }
 ```
